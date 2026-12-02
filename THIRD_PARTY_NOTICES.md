@@ -55,13 +55,14 @@ its own; these acknowledgements do not imply endorsement.
 
 The production application is a static build. It has no remotely loaded runtime
 library and no server-side package installation. Each package link below opens
-the exact npm distribution record reviewed on 13 September 2026. The copyright
+the exact npm distribution record reviewed on 13 September 2026, or on 2
+December 2026 for versions changed by that day's security updates. The copyright
 holder comes from the installed package's licence file, which is the
 authoritative notice distributed with that package.
 
 | Package and source | Copyright notice | Purpose | Licence |
 | --- | --- | --- | --- |
-| [`astro` 7.3.1](https://www.npmjs.com/package/astro/v/7.3.1) | Fred K. Schott | Static site and build framework | MIT |
+| [`astro` 7.4.14](https://www.npmjs.com/package/astro/v/7.4.14) | Fred K. Schott | Static site and build framework | MIT |
 | [`@astrojs/react` 6.0.5](https://www.npmjs.com/package/@astrojs/react/v/6.0.5) | Fred K. Schott | React rendering and hydration integration | MIT |
 | [`react` 19.2.8](https://www.npmjs.com/package/react/v/19.2.8) | Meta Platforms, Inc. and affiliates | Interactive studio component model | MIT |
 | [`react-dom` 19.2.8](https://www.npmjs.com/package/react-dom/v/19.2.8) | Meta Platforms, Inc. and affiliates | Browser rendering | MIT |
@@ -77,20 +78,21 @@ the project and are not separately shipped as hosted application services:
 | [`@testing-library/react` 16.3.3](https://www.npmjs.com/package/@testing-library/react/v/16.3.3) | Kent C. Dodds | MIT |
 | [`@types/react` 19.2.18](https://www.npmjs.com/package/@types/react/v/19.2.18) | Microsoft Corporation and contributors | MIT |
 | [`@types/react-dom` 19.2.7](https://www.npmjs.com/package/@types/react-dom/v/19.2.7) | Microsoft Corporation and contributors | MIT |
-| [`eslint` 10.10.0](https://www.npmjs.com/package/eslint/v/10.10.0) | OpenJS Foundation and other contributors | MIT |
+| [`eslint` 10.16.0](https://www.npmjs.com/package/eslint/v/10.16.0) | OpenJS Foundation and other contributors | MIT |
 | [`eslint-plugin-astro` 1.7.0](https://www.npmjs.com/package/eslint-plugin-astro/v/1.7.0) | Yosuke Ota | MIT |
 | [`eslint-plugin-react-hooks` 7.1.1](https://www.npmjs.com/package/eslint-plugin-react-hooks/v/7.1.1) | Meta Platforms, Inc. and affiliates | MIT |
-| [`happy-dom` 20.14.0](https://www.npmjs.com/package/happy-dom/v/20.14.0) | David Ortner | MIT |
-| [`markdownlint-cli2` 0.23.2](https://www.npmjs.com/package/markdownlint-cli2/v/0.23.2) | David Anson | MIT |
+| [`happy-dom` 21.0.4](https://www.npmjs.com/package/happy-dom/v/21.0.4) | David Ortner | MIT |
+| [`markdownlint-cli2` 0.24.2](https://www.npmjs.com/package/markdownlint-cli2/v/0.24.2) | David Anson | MIT |
 | [`prettier` 3.9.6](https://www.npmjs.com/package/prettier/v/3.9.6) | James Long and contributors | MIT |
 | [`prettier-plugin-astro` 0.14.1](https://www.npmjs.com/package/prettier-plugin-astro/v/0.14.1) | Nate Moore | MIT |
 | [`typescript` 6.0.3](https://www.npmjs.com/package/typescript/v/6.0.3) | Microsoft Corporation | Apache-2.0 |
-| [`typescript-eslint` 8.69.0](https://www.npmjs.com/package/typescript-eslint/v/8.69.0) | typescript-eslint and other contributors | MIT |
-| [`vitest` 5.0.0](https://www.npmjs.com/package/vitest/v/5.0.0) | VoidZero Inc. and Vitest contributors | MIT |
+| [`typescript-eslint` 8.74.0](https://www.npmjs.com/package/typescript-eslint/v/8.74.0) | typescript-eslint and other contributors | MIT |
+| [`vitest` 5.1.2](https://www.npmjs.com/package/vitest/v/5.1.2) | VoidZero Inc. and Vitest contributors | MIT |
 
 Exact package names, versions, resolved dependencies, and integrity records are
 stored in `package.json` and `package-lock.json`. The installed package tree was
-reviewed on 13 September 2026. Its declared licences include MIT, Apache-2.0,
+reviewed on 13 September 2026, and its declared licences were compared again on
+2 December 2026. Its declared licences include MIT, Apache-2.0,
 ISC, BSD-2-Clause, BSD-3-Clause, 0BSD, BlueOak-1.0.0, CC0-1.0, CC-BY-4.0,
 MPL-2.0, LGPL-3.0-or-later, and Python-2.0. Copyleft-licensed packages are
 build-time transitive binaries or tools and are not modified or served as part
